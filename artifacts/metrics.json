@@ -1,0 +1,304 @@
+{
+  "dataset": {
+    "rows": 150000,
+    "features": 39,
+    "positive_clicks": 4546,
+    "ctr": 0.030306666666666666,
+    "max_null_rate": 0.43843333333333334,
+    "overall_null_rate": 0.1003157264957265,
+    "train_rows": 105000,
+    "val_rows": 22500,
+    "test_rows": 22500
+  },
+  "selected_model": "LightGBM (Optuna + Platt Calibrated)",
+  "optuna_best_params": {
+    "n_estimators": 306,
+    "num_leaves": 29,
+    "learning_rate": 0.023825041912123594,
+    "min_child_samples": 89,
+    "subsample": 0.8320457481218804,
+    "colsample_bytree": 0.6488152939379115,
+    "reg_lambda": 0.3058656666978526
+  },
+  "optuna_best_val_logloss": 0.122871,
+  "models": {
+    "Logistic Regression (Hashed)": {
+      "roc_auc": 0.7047451943489091,
+      "pr_auc": 0.08010131634764267,
+      "log_loss": 0.12357651923838116,
+      "rig": 0.05789517147850498,
+      "brier_score": 0.02759922861026719,
+      "ece": 0.0017618599247241314,
+      "precision": 0.08829676071055381,
+      "recall": 0.25920245398773006,
+      "f1": 0.13172252533125486,
+      "threshold": 0.07,
+      "actual_ctr": 0.02897777777777778,
+      "mean_predicted_ctr": 0.03059320667945473,
+      "calibration_ratio": 1.0557471630179929
+    },
+    "Logistic Regression (Balanced)": {
+      "roc_auc": 0.70142042455066,
+      "pr_auc": 0.07495886576545888,
+      "log_loss": 0.5995384912338405,
+      "rig": -3.5706750032854577,
+      "brier_score": 0.20586611711607988,
+      "ece": 0.38323767933324276,
+      "precision": 0.055425663595103834,
+      "recall": 0.6180981595092024,
+      "f1": 0.10172914300138837,
+      "threshold": 0.5,
+      "actual_ctr": 0.02897777777777778,
+      "mean_predicted_ctr": 0.4122154571110206,
+      "calibration_ratio": 14.225226664107305
+    },
+    "XGBoost (Baseline)": {
+      "roc_auc": 0.7390882320235965,
+      "pr_auc": 0.09718599230410258,
+      "log_loss": 0.11971275966551011,
+      "rig": 0.08735114395840804,
+      "brier_score": 0.027221851917208086,
+      "ece": 0.0014521146804818673,
+      "precision": 0.10396570203644159,
+      "recall": 0.29754601226993865,
+      "f1": 0.15409054805401112,
+      "threshold": 0.07,
+      "actual_ctr": 0.02897777777777778,
+      "mean_predicted_ctr": 0.03041995922234944,
+      "calibration_ratio": 1.049768531446108
+    },
+    "LightGBM (Optuna-Tuned)": {
+      "roc_auc": 0.7398255487439148,
+      "pr_auc": 0.10605371874537604,
+      "log_loss": 0.11950543709730416,
+      "rig": 0.08893169982591487,
+      "brier_score": 0.027135456644821022,
+      "ece": 0.002128303183160515,
+      "precision": 0.1147919876733436,
+      "recall": 0.2285276073619632,
+      "f1": 0.15282051282051282,
+      "threshold": 0.08,
+      "actual_ctr": 0.02897777777777778,
+      "mean_predicted_ctr": 0.030573924830808483,
+      "calibration_ratio": 1.0550817617993724
+    },
+    "LightGBM (Optuna + Platt Calibrated)": {
+      "roc_auc": 0.7398255487439148,
+      "pr_auc": 0.10605371874537604,
+      "log_loss": 0.11944893640451308,
+      "rig": 0.08936244165147644,
+      "brier_score": 0.027135122130012127,
+      "ece": 0.0007293666035877386,
+      "precision": 0.11854360711261643,
+      "recall": 0.2147239263803681,
+      "f1": 0.15275504637206766,
+      "threshold": 0.08,
+      "actual_ctr": 0.02897777777777778,
+      "mean_predicted_ctr": 0.02933509410781965,
+      "calibration_ratio": 1.0123307015735308
+    },
+    "LightGBM (Optuna + Isotonic Calibrated)": {
+      "roc_auc": 0.7373027855029619,
+      "pr_auc": 0.0947604127667059,
+      "log_loss": 0.11998544947783685,
+      "rig": 0.08527225073124023,
+      "brier_score": 0.02724217099165857,
+      "ece": 0.0005811274040552846,
+      "precision": 0.1157580283793876,
+      "recall": 0.23773006134969324,
+      "f1": 0.155700652938222,
+      "threshold": 0.07,
+      "actual_ctr": 0.02897777777777778,
+      "mean_predicted_ctr": 0.029306844065921177,
+      "calibration_ratio": 1.0113558151583228
+    }
+  },
+  "calibration_bins_uncalibrated": [
+    {
+      "mean_predicted_ctr": 0.007546601609261583,
+      "observed_ctr": 0.0044444444444444444,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.010424205339475853,
+      "observed_ctr": 0.009777777777777778,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.012885426343132701,
+      "observed_ctr": 0.011111111111111112,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.015657097714820257,
+      "observed_ctr": 0.010666666666666666,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.018888000178780867,
+      "observed_ctr": 0.01911111111111111,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.022956262277070903,
+      "observed_ctr": 0.024444444444444446,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.02870531752563381,
+      "observed_ctr": 0.020888888888888887,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.03705415974984283,
+      "observed_ctr": 0.035111111111111114,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.051358549767821546,
+      "observed_ctr": 0.05733333333333333,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.1002636278022445,
+      "observed_ctr": 0.09688888888888889,
+      "count": 2250
+    }
+  ],
+  "calibration_bins_calibrated": [
+    {
+      "mean_predicted_ctr": 0.0071181502977929875,
+      "observed_ctr": 0.0044444444444444444,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.00986058862456657,
+      "observed_ctr": 0.009777777777777778,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.01221259735535502,
+      "observed_ctr": 0.011111111111111112,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.014866667805874345,
+      "observed_ctr": 0.010666666666666666,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.017966468690358332,
+      "observed_ctr": 0.01911111111111111,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.02187749875960108,
+      "observed_ctr": 0.024444444444444446,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.02741684550815933,
+      "observed_ctr": 0.020888888888888887,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.03548286806961078,
+      "observed_ctr": 0.035111111111111114,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.04935179437394485,
+      "observed_ctr": 0.05733333333333333,
+      "count": 2250
+    },
+    {
+      "mean_predicted_ctr": 0.0971974615929332,
+      "observed_ctr": 0.09688888888888889,
+      "count": 2250
+    }
+  ],
+  "top_feature_importances": [
+    {
+      "feature": "integer_feature_12",
+      "importance": 439,
+      "share": 0.0512
+    },
+    {
+      "feature": "categorical_feature_5_te",
+      "importance": 260,
+      "share": 0.0303
+    },
+    {
+      "feature": "categorical_feature_26_te",
+      "importance": 259,
+      "share": 0.0302
+    },
+    {
+      "feature": "integer_feature_8",
+      "importance": 257,
+      "share": 0.03
+    },
+    {
+      "feature": "categorical_feature_2_te",
+      "importance": 254,
+      "share": 0.0296
+    },
+    {
+      "feature": "integer_feature_2",
+      "importance": 246,
+      "share": 0.0287
+    },
+    {
+      "feature": "categorical_feature_12_freq",
+      "importance": 227,
+      "share": 0.0265
+    },
+    {
+      "feature": "categorical_feature_7_te",
+      "importance": 223,
+      "share": 0.026
+    },
+    {
+      "feature": "integer_feature_4",
+      "importance": 221,
+      "share": 0.0258
+    },
+    {
+      "feature": "categorical_feature_15_te",
+      "importance": 218,
+      "share": 0.0254
+    },
+    {
+      "feature": "categorical_feature_4_te",
+      "importance": 217,
+      "share": 0.0253
+    },
+    {
+      "feature": "categorical_feature_12_te",
+      "importance": 217,
+      "share": 0.0253
+    },
+    {
+      "feature": "integer_feature_1",
+      "importance": 216,
+      "share": 0.0252
+    },
+    {
+      "feature": "categorical_feature_3_te",
+      "importance": 213,
+      "share": 0.0249
+    },
+    {
+      "feature": "categorical_feature_8_te",
+      "importance": 211,
+      "share": 0.0246
+    }
+  ],
+  "latency": {
+    "single_p50_ms": 8.506,
+    "single_p95_ms": 12.779,
+    "single_p99_ms": 15.116,
+    "batch_1000_ms": 453.55,
+    "batch_throughput_rps": 2204.8
+  }
+}
